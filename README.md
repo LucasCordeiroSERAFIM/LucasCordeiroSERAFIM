@@ -1,16 +1,32 @@
-## Hi there 👋
+# Olá, eu sou o Lucas Cordeiro 👋
 
-<!--
-**LucasCordeiroSERAFIM/LucasCordeiroSERAFIM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desenvolvedor Front-End** em São Paulo, com foco em Angular, JavaScript, TypeScript e interfaces responsivas. Também tenho experiência com testes exploratórios e boas práticas de qualidade de software.
 
-Here are some ideas to get you started:
+## 🚀 Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Angular
+- TypeScript
+- JavaScript
+- HTML5 e CSS3
+- Consumo de APIs REST
+- LocalStorage e CRUD
+- Testes exploratórios
+- Git e GitHub
+
+## 📌 Projetos em destaque
+
+- [PokedexAngular](https://github.com/LucasCordeiroSERAFIM/PokedexAngular) — Pokedex com consumo de API e animações em CSS.
+- [ListadeTarefasAngular](https://github.com/LucasCordeiroSERAFIM/ListadeTarefasAngular) — Lista de tarefas em Angular com persistência no LocalStorage.
+- [Filmes_Api](https://github.com/LucasCordeiroSERAFIM/Filmes_Api) — Aplicação Angular integrada com API de filmes.
+- [ReplicaInstagram](https://github.com/LucasCordeiroSERAFIM/ReplicaInstagram) — Reprodução de interface baseada no Instagram.
+
+## 🌱 Atualmente
+
+Aprofundando conhecimentos em Angular, desenvolvimento Front-End moderno e práticas de testes para construir interfaces mais acessíveis, reutilizáveis e confiáveis.
+
+## 📫 Contato
+
+- GitHub: [LucasCordeiroSERAFIM](https://github.com/LucasCordeiroSERAFIM)
+- Localização: São Paulo, Brasil
+
+> Aberto a oportunidades como Desenvolvedor Front-End Júnior ou posição correlata.
