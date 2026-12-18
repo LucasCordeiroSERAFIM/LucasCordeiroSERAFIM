@@ -27,13 +27,6 @@ Utilizo ferramentas de Inteligência Artificial como apoio para pesquisar soluç
 - [Meu-Perfil](https://github.com/LucasCordeiroSERAFIM/Meu-Perfil) — projeto de apresentação pessoal.
 - [Gerador_de_Senhas](https://github.com/LucasCordeiroSERAFIM/Gerador_de_Senhas) — gerador de senhas.
 - [Landing-Page](https://github.com/LucasCordeiroSERAFIM/-Landing-Page) — landing page de apresentação de um aplicativo.
-- [Flexbox-alinhamento-e-distribuindo-elementos](https://github.com/LucasCordeiroSERAFIM/Flexbox-alinhamento-e-distribuindo-elementos) — exemplos de alinhamento e distribuição com Flexbox.
-- [AngularForms](https://github.com/LucasCordeiroSERAFIM/AngularForms) — exemplo de utilização de formulários em Angular.
-- [CrudServices](https://github.com/LucasCordeiroSERAFIM/CrudServices) — CRUD com JSON Server.
-- [Template_Empresa_Completo](https://github.com/LucasCordeiroSERAFIM/Template_Empresa_Completo) — template de site para empresa com HTML, CSS e JavaScript.
-- [MoldesHTML_JS_CSS](https://github.com/LucasCordeiroSERAFIM/MoldesHTML_JS_CSS) — modelos HTML, CSS e JavaScript.
-- [Pagina_com_flexBox](https://github.com/LucasCordeiroSERAFIM/Pagina_com_flexBox) — clínica médica desenvolvida com Flexbox.
-- [WebDesignUIUX](https://github.com/LucasCordeiroSERAFIM/WebDesignUIUX) — projeto de design web e UI/UX.
 
 ## Interesses
 
