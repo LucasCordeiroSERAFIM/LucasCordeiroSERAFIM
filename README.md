@@ -32,4 +32,5 @@ Tenho interesse em desenvolvimento Front-End com Angular e TypeScript, soluçõe
 ## Contato
 
 - [GitHub](https://github.com/LucasCordeiroSERAFIM)
+- [WhatsApp: (15) 99821-2895](https://wa.me/5515998212895)
 - Sorocaba, São Paulo, Brasil
