@@ -23,7 +23,7 @@ Utilizo ferramentas de Inteligência Artificial como apoio para pesquisar soluç
 - [PokedexAngular](https://github.com/LucasCordeiroSERAFIM/PokedexAngular) — aplicação de Pokédex com consumo de API e animações em CSS.
 - [ListadeTarefasAngular](https://github.com/LucasCordeiroSERAFIM/ListadeTarefasAngular) — lista de tarefas em Angular com persistência no LocalStorage.
 - [Filmes_Api](https://github.com/LucasCordeiroSERAFIM/Filmes_Api) — aplicação Angular integrada a uma API de filmes.
-- [ReplicaInstagram](https://github.com/LucasCordeiroSERAFIM/ReplicaInstagram) — projeto de reprodução de interface inspirado no Instagram.
+- 
 
 ## Interesses
 
