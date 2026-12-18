@@ -1,32 +1,35 @@
 # Olá, eu sou o Lucas Cordeiro 👋
 
-**Desenvolvedor Front-End** em Sorocaba São Paulo, com foco em Angular, JavaScript, TypeScript e interfaces responsivas. Também tenho experiência com testes exploratórios e boas práticas de qualidade de software.
+**Desenvolvedor Front-End | Angular · TypeScript · JavaScript**
 
-## 🚀 Tecnologias
+## Sobre
 
-- Angular
-- TypeScript
-- JavaScript
-- HTML5 e CSS3
-- Consumo de APIs REST
-- LocalStorage e CRUD
-- Testes exploratórios
-- Git e GitHub
+Atuo no desenvolvimento, na manutenção e na evolução de aplicações web, contribuindo para a criação de interfaces e funcionalidades com JavaScript, Angular e tecnologias do ecossistema TOTVS. Minha trajetória inclui experiências na TOTVS e na Universidade de Sorocaba, além de projetos práticos de desenvolvimento web.
 
-## 📌 Projetos em destaque
+Utilizo ferramentas de Inteligência Artificial como apoio para pesquisar soluções, compreender código, agilizar tarefas repetitivas, investigar possíveis erros e apoiar a criação e a revisão de testes. Analiso, adapto e valido as sugestões antes de aplicá-las, mantendo o foco na qualidade e na adequação das entregas.
 
-- [PokedexAngular](https://github.com/LucasCordeiroSERAFIM/PokedexAngular) — Pokedex com consumo de API e animações em CSS.
-- [ListadeTarefasAngular](https://github.com/LucasCordeiroSERAFIM/ListadeTarefasAngular) — Lista de tarefas em Angular com persistência no LocalStorage.
-- [Filmes_Api](https://github.com/LucasCordeiroSERAFIM/Filmes_Api) — Aplicação Angular integrada com API de filmes.
-- [ReplicaInstagram](https://github.com/LucasCordeiroSERAFIM/ReplicaInstagram) — Reprodução de interface baseada no Instagram.
+## Conhecimentos técnicos
 
-## 🌱 Atualmente
+- **Front-End:** HTML5, CSS3, JavaScript, jQuery e Bootstrap
+- **Frameworks e bibliotecas:** Angular, TypeScript e RxJS
+- **Plataformas:** TOTVS Fluig e ecossistema TOTVS
+- **Templates:** Mustache
+- **Qualidade de software:** BDD, Jest e testes exploratórios
+- **Ferramentas:** Git e GitHub
+- **IA aplicada ao desenvolvimento:** pesquisa, análise e compreensão de código, investigação de possíveis erros e apoio a testes
 
-Aprofundando conhecimentos em Angular, desenvolvimento Front-End moderno e práticas de testes para construir interfaces mais acessíveis, reutilizáveis e confiáveis.
+## Projetos em destaque
 
-## 📫 Contato
+- [PokedexAngular](https://github.com/LucasCordeiroSERAFIM/PokedexAngular) — aplicação de Pokédex com consumo de API e animações em CSS.
+- [ListadeTarefasAngular](https://github.com/LucasCordeiroSERAFIM/ListadeTarefasAngular) — lista de tarefas em Angular com persistência no LocalStorage.
+- [Filmes_Api](https://github.com/LucasCordeiroSERAFIM/Filmes_Api) — aplicação Angular integrada a uma API de filmes.
+- [ReplicaInstagram](https://github.com/LucasCordeiroSERAFIM/ReplicaInstagram) — projeto de reprodução de interface inspirado no Instagram.
 
-- GitHub: [LucasCordeiroSERAFIM](https://github.com/LucasCordeiroSERAFIM)
-- Localização: São Paulo, Brasil
+## Interesses
 
-> Aberto a oportunidades como Desenvolvedor Front-End Júnior ou posição correlata.
+Tenho interesse em desenvolvimento Front-End com Angular e TypeScript, soluções com TOTVS Fluig e práticas de qualidade e testes de software.
+
+## Contato
+
+- [GitHub](https://github.com/LucasCordeiroSERAFIM)
+- Sorocaba, São Paulo, Brasil
