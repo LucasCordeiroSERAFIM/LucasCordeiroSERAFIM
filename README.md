@@ -1,6 +1,6 @@
 # Olá, eu sou o Lucas Cordeiro 👋
 
-**Desenvolvedor Front-End** em São Paulo, com foco em Angular, JavaScript, TypeScript e interfaces responsivas. Também tenho experiência com testes exploratórios e boas práticas de qualidade de software.
+**Desenvolvedor Front-End** em Sorocaba São Paulo, com foco em Angular, JavaScript, TypeScript e interfaces responsivas. Também tenho experiência com testes exploratórios e boas práticas de qualidade de software.
 
 ## 🚀 Tecnologias
 
