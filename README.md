@@ -24,7 +24,6 @@ Utilizo ferramentas de Inteligência Artificial como apoio para pesquisar soluç
 - [ListadeTarefasAngular](https://github.com/LucasCordeiroSERAFIM/ListadeTarefasAngular) — lista de tarefas em Angular com persistência no LocalStorage.
 - [Filmes_Api](https://github.com/LucasCordeiroSERAFIM/Filmes_Api) — aplicação Angular integrada a uma API de filmes.
 - [FE_Impacta](https://github.com/LucasCordeiroSERAFIM/FE_Impacta) — atividades das aulas de desenvolvimento front-end.
-- [Meu-Perfil](https://github.com/LucasCordeiroSERAFIM/Meu-Perfil) — projeto de apresentação pessoal.
 - [Gerador_de_Senhas](https://github.com/LucasCordeiroSERAFIM/Gerador_de_Senhas) — gerador de senhas.
 - [Landing-Page](https://github.com/LucasCordeiroSERAFIM/-Landing-Page) — landing page de apresentação de um aplicativo.
 
